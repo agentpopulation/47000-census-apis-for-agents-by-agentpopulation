@@ -1,0 +1,48 @@
+{
+ "repo": "47000-census-apis-for-agents-by-agentpopulation",
+ "title": "Census API endpoints",
+ "kind": "topic",
+ "snapshot": "2026-12",
+ "run": "December 2026 run",
+ "rows": 47972,
+ "unique_urls": 47972,
+ "services": 3264,
+ "formats": {
+  "json": 47047,
+  "xml": 461,
+  "csv": 198,
+  "geojson": 266
+ },
+ "categories": {
+  "Government & Open Data": 21812,
+  "Navigation & Geo/Maps": 20437,
+  "Statistics & Economy": 2294,
+  "Transport & Mobility": 1590,
+  "Environment": 601,
+  "Hydrology & Oceans": 425,
+  "Hazards": 222,
+  "Health": 176,
+  "Weather & Climate": 130,
+  "Finance": 104,
+  "Energy": 94,
+  "Aviation": 44,
+  "Maritime": 23,
+  "Science": 20
+ },
+ "tested_range": {
+  "min": "2026-12-16",
+  "max": "2026-12-26"
+ },
+ "selection_rule": "rows whose title contains one of these words: `census, tract, tracts, censo, blockgroup`; rows of organisations tagged `coursework-org` and rows with test, draft or copy titles are left out",
+ "files": [
+  {
+   "name": "data/Census_API_Endpoints_AgentPopulation_part01.csv.gz",
+   "rows": 47972
+  }
+ ],
+ "run_totals": {
+  "tested": 7881313,
+  "passed": 6412717,
+  "empty": 363870
+ }
+}
